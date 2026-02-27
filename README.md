@@ -17,6 +17,7 @@ FizzBuzz is a classic programming problem:
 - Otherwise, print the number itself
 
 Example output for N = 15:
+```
 1
 2
 Fizz
@@ -32,7 +33,7 @@ Fizz
 13
 14
 FizzBuzz
-
+```
 ---
 
 ## 🎯 Purpose of This Repository
@@ -51,20 +52,6 @@ It can be useful for:
 - Interview preparation
 - Practicing clean code principles
 - Comparing implementations across languages
-
----
-
-## 🧠 Variations Included (if applicable)
-
-Depending on your implementations, you may include:
-
-- Standard FizzBuzz
-- Custom range FizzBuzz
-- Parameterized divisors
-- Object-oriented version
-- Functional-style implementation
-- Optimized / condensed version
-- Extended versions (e.g., FizzBuzzPop, PrimeFizzBuzz, etc.)
 
 ---
 
